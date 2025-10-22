@@ -50,6 +50,7 @@ let newStory = story.slice(0 , removeFromIndex);
 console.log(newStory);
 
 
+
 /* Opdracht 6 */
 // Maak van onderstaand bedrag een Nederlands bedrag door het volgende te doen:
 // * Vervang het dollar-teken voor een euro-teken
